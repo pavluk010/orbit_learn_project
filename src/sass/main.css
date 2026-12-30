@@ -24,6 +24,46 @@ h1, h2, h3, h4, h5, h6, p {
   margin: 0;
 }
 
+.header .container {
+  padding: 17px 120px;
+  display: flex;
+  align-items: center;
+  border: 1px solid rgba(221, 227, 236, 0.86);
+}
+.header__list {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-left: auto;
+}
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #11182d;
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 20px;
+  text-decoration: none;
+}
+.header__links {
+  color: #9ea1a9;
+  font-family: Inter;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 20px;
+  text-decoration: none;
+}
+.header__btn {
+  padding: 11px 18px;
+  border: 1px solid #e5e8ef;
+  border-radius: 50px;
+  color: #11182d;
+  font-weight: 700;
+  background-color: transparent;
+}
+
 .build {
   background-color: #f5f7fb;
 }
