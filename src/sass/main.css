@@ -22,4 +22,57 @@ img {
 
 h1, h2, h3, h4, h5, h6, p {
   margin: 0;
+}
+
+.work {
+  padding: 96px 0;
+  background: #0B1020;
+}
+.work__title {
+  color: #A3E635;
+  font-family: Inter;
+  font-size: 12.5px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 18.72px;
+  letter-spacing: 1.123px;
+}
+.work__name {
+  align-self: stretch;
+  color: #fff;
+  font-family: Inter;
+  font-size: 54.4px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 58.75px;
+  letter-spacing: -2.448px;
+}
+.work__about {
+  align-self: stretch;
+  color: rgba(255, 255, 255, 0.72);
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  margin-top: 14px;
+}
+.work__btn {
+  padding: 14px 24px;
+  display: flex;
+  min-height: 54px;
+  padding: 14px 24px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0);
+  background: #FFF;
+  color: #0B1020;
+  text-align: center;
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 750;
+  line-height: 24px;
+  margin-top: 32px;
 }/*# sourceMappingURL=main.css.map */
