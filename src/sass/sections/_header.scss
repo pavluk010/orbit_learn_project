@@ -1,0 +1,41 @@
+.header{
+ & .container{
+    padding: 17px 120px;
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(221, 227, 236, 0.86);
+}
+&__list{
+display: flex;
+align-items: center;
+gap: 32px;
+margin-left: auto;
+}
+&__logo{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #11182d;
+font-family: Inter;
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 20px;
+  text-decoration: none;
+}
+&__links{
+     color: #9ea1a9;
+font-family: Inter;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 20px;
+  text-decoration: none;
+}
+&__btn{
+     padding: 11px 18px;
+  border: 1px solid #e5e8ef;
+  border-radius: 50px;
+  color: #11182d;
+  font-weight: 700;
+  background-color: transparent;
+}
+}
